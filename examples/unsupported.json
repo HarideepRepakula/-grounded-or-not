@@ -1,0 +1,21 @@
+{
+    "reference": "The software subscription costs Rs 999 per month. The free trial lasts 14 days. Users can cancel their subscription at any time.",
+    "answer": "The software subscription costs Rs 499 per month. The free trial lasts 30 days. Customer support is available 24 hours a day.",
+    "expected_results": [
+        {
+            "claim": "The software subscription costs Rs 499 per month.",
+            "verdict": "UNSUPPORTED",
+            "evidence": null
+        },
+        {
+            "claim": "The free trial lasts 30 days.",
+            "verdict": "UNSUPPORTED",
+            "evidence": null
+        },
+        {
+            "claim": "Customer support is available 24 hours a day.",
+            "verdict": "UNSUPPORTED",
+            "evidence": null
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "reference": "Delivery is free for orders above Rs 500. Orders can be cancelled within 5 minutes. Refunds are processed within 7 business days.",
+    "answer": "Delivery is free for orders above Rs 500. Orders can be cancelled within 15 minutes. Refunds are processed within 7 business days. All customers receive a 20 percent discount.",
+    "expected_results": [
+        {
+            "claim": "Delivery is free for orders above Rs 500.",
+            "verdict": "SUPPORTED",
+            "evidence": "Delivery is free for orders above Rs 500."
+        },
+        {
+            "claim": "Orders can be cancelled within 15 minutes.",
+            "verdict": "UNSUPPORTED",
+            "evidence": null
+        },
+        {
+            "claim": "Refunds are processed within 7 business days.",
+            "verdict": "SUPPORTED",
+            "evidence": "Refunds are processed within 7 business days."
+        },
+        {
+            "claim": "All customers receive a 20 percent discount.",
+            "verdict": "UNSUPPORTED",
+            "evidence": null
+        }
+    ]
+}

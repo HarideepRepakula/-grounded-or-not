@@ -1,0 +1,16 @@
+{
+    "reference": "The daily ATM withdrawal limit is Rs 25000. The minimum account balance is Rs 5000. The bank provides five free ATM transactions per month.",
+    "answer": "The daily ATM withdrawal limit is Rs 25000. The bank provides five free ATM transactions per month.",
+    "expected_results": [
+        {
+            "claim": "The daily ATM withdrawal limit is Rs 25000.",
+            "verdict": "SUPPORTED",
+            "evidence": "The daily ATM withdrawal limit is Rs 25000."
+        },
+        {
+            "claim": "The bank provides five free ATM transactions per month.",
+            "verdict": "SUPPORTED",
+            "evidence": "The bank provides five free ATM transactions per month."
+        }
+    ]
+}
